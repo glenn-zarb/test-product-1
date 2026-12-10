@@ -5,6 +5,8 @@
 This repository contains an ASP.NET Core Web API in `src/WeatherForecastApi` with a live weather endpoint:
 
 - `GET /weatherforecast?location=<location>`
+- `GET /weatherforecast/history?location=<location>&date=<YYYY-MM-DD>`
+  - `date` must be a valid past UTC date in `YYYY-MM-DD` format (today/future dates are rejected)
 
 ### Required configuration
 

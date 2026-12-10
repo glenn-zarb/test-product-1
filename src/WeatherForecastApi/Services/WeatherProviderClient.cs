@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.WebUtilities;
@@ -33,6 +34,78 @@ public sealed class WeatherProviderClient : IWeatherProviderClient
                 ["key"] = _options.ApiKey
             });
 
+        return await GetForecastResponseAsync<WeatherProviderCurrentResponse>(
+            requestUri,
+            static response =>
+            {
+                var locationName = response?.Location?.Name;
+                var summary = response?.Current?.Condition?.Text;
+                var temperatureC = response?.Current?.TemperatureC;
+                var lastUpdatedEpoch = response?.Current?.LastUpdatedEpoch;
+
+                if (string.IsNullOrWhiteSpace(locationName) ||
+                    string.IsNullOrWhiteSpace(summary) ||
+                    temperatureC is null ||
+                    lastUpdatedEpoch is null)
+                {
+                    throw new WeatherProviderUnavailableException("Weather provider response was missing required fields.");
+                }
+
+                return new WeatherForecastResponse(
+                    locationName,
+                    temperatureC.Value,
+                    summary,
+                    DateTimeOffset.FromUnixTimeSeconds(lastUpdatedEpoch.Value));
+            },
+            cancellationToken);
+    }
+
+    public async Task<WeatherForecastResponse> GetHistoricalForecastAsync(
+        string location,
+        DateOnly date,
+        CancellationToken cancellationToken)
+    {
+        var requestUri = QueryHelpers.AddQueryString(
+            "v1/history.json",
+            new Dictionary<string, string?>
+            {
+                ["q"] = location,
+                ["dt"] = date.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture),
+                ["key"] = _options.ApiKey
+            });
+
+        return await GetForecastResponseAsync<WeatherProviderHistoryResponse>(
+            requestUri,
+            static response =>
+            {
+                var locationName = response?.Location?.Name;
+                var forecastDay = response?.Forecast?.ForecastDays?.FirstOrDefault();
+                var summary = forecastDay?.Day?.Condition?.Text;
+                var averageTemperatureC = forecastDay?.Day?.AverageTemperatureC;
+                var dateEpoch = forecastDay?.DateEpoch;
+
+                if (string.IsNullOrWhiteSpace(locationName) ||
+                    string.IsNullOrWhiteSpace(summary) ||
+                    averageTemperatureC is null ||
+                    dateEpoch is null)
+                {
+                    throw new WeatherProviderUnavailableException("Weather provider response was missing required fields.");
+                }
+
+                return new WeatherForecastResponse(
+                    locationName,
+                    averageTemperatureC.Value,
+                    summary,
+                    DateTimeOffset.FromUnixTimeSeconds(dateEpoch.Value));
+            },
+            cancellationToken);
+    }
+
+    private async Task<WeatherForecastResponse> GetForecastResponseAsync<TProviderResponse>(
+        string requestUri,
+        Func<TProviderResponse?, WeatherForecastResponse> mapResponse,
+        CancellationToken cancellationToken)
+    {
         try
         {
             using var response = await _httpClient.GetAsync(requestUri, cancellationToken);
@@ -43,29 +116,11 @@ public sealed class WeatherProviderClient : IWeatherProviderClient
             }
 
             await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
-            var providerResponse = await JsonSerializer.DeserializeAsync<WeatherProviderCurrentResponse>(
+            var providerResponse = await JsonSerializer.DeserializeAsync<TProviderResponse>(
                 stream,
                 SerializerOptions,
                 cancellationToken);
-
-            var locationName = providerResponse?.Location?.Name;
-            var summary = providerResponse?.Current?.Condition?.Text;
-            var temperatureC = providerResponse?.Current?.TemperatureC;
-            var lastUpdatedEpoch = providerResponse?.Current?.LastUpdatedEpoch;
-
-            if (string.IsNullOrWhiteSpace(locationName) ||
-                string.IsNullOrWhiteSpace(summary) ||
-                temperatureC is null ||
-                lastUpdatedEpoch is null)
-            {
-                throw new WeatherProviderUnavailableException("Weather provider response was missing required fields.");
-            }
-
-            return new WeatherForecastResponse(
-                locationName,
-                temperatureC.Value,
-                summary,
-                DateTimeOffset.FromUnixTimeSeconds(lastUpdatedEpoch.Value));
+            return mapResponse(providerResponse);
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
@@ -88,6 +143,21 @@ public sealed class WeatherProviderClient : IWeatherProviderClient
     private sealed record WeatherProviderCurrentResponse(
         [property: JsonPropertyName("location")] WeatherProviderLocation? Location,
         [property: JsonPropertyName("current")] WeatherProviderCurrent? Current);
+
+    private sealed record WeatherProviderHistoryResponse(
+        [property: JsonPropertyName("location")] WeatherProviderLocation? Location,
+        [property: JsonPropertyName("forecast")] WeatherProviderHistoryForecast? Forecast);
+
+    private sealed record WeatherProviderHistoryForecast(
+        [property: JsonPropertyName("forecastday")] IReadOnlyList<WeatherProviderForecastDay>? ForecastDays);
+
+    private sealed record WeatherProviderForecastDay(
+        [property: JsonPropertyName("date_epoch")] long? DateEpoch,
+        [property: JsonPropertyName("day")] WeatherProviderHistoryDay? Day);
+
+    private sealed record WeatherProviderHistoryDay(
+        [property: JsonPropertyName("avgtemp_c")] decimal? AverageTemperatureC,
+        [property: JsonPropertyName("condition")] WeatherProviderCondition? Condition);
 
     private sealed record WeatherProviderLocation(
         [property: JsonPropertyName("name")] string? Name);

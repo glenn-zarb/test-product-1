@@ -1,3 +1,4 @@
+using System.Globalization;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.Extensions.Options;
 using WeatherForecastApi.Models;
@@ -7,6 +8,7 @@ using WeatherForecastApi.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddOpenApi();
+builder.Services.AddSingleton(TimeProvider.System);
 builder.Services
     .AddOptions<WeatherProviderOptions>()
     .Bind(builder.Configuration.GetSection(WeatherProviderOptions.SectionName))
@@ -59,6 +61,55 @@ app.MapGet(
             }
         })
     .WithName("GetWeatherForecast");
+
+app.MapGet(
+        "/weatherforecast/history",
+        async Task<Results<Ok<WeatherForecastResponse>, BadRequest<ErrorResponse>, JsonHttpResult<ErrorResponse>>> (
+            string? location,
+            string? date,
+            IWeatherProviderClient weatherProviderClient,
+            TimeProvider timeProvider,
+            CancellationToken cancellationToken) =>
+        {
+            if (string.IsNullOrWhiteSpace(location))
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_location", "A non-empty 'location' query value is required."));
+            }
+
+            if (!DateOnly.TryParseExact(
+                    date,
+                    "yyyy-MM-dd",
+                    CultureInfo.InvariantCulture,
+                    DateTimeStyles.None,
+                    out var parsedDate))
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_date", "A valid past 'date' query value in YYYY-MM-DD format is required."));
+            }
+
+            var currentUtcDate = DateOnly.FromDateTime(timeProvider.GetUtcNow().UtcDateTime);
+            if (parsedDate >= currentUtcDate)
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_date", "A valid past 'date' query value in YYYY-MM-DD format is required."));
+            }
+
+            try
+            {
+                var forecast = await weatherProviderClient.GetHistoricalForecastAsync(location, parsedDate, cancellationToken);
+                return TypedResults.Ok(forecast);
+            }
+            catch (WeatherProviderUnavailableException)
+            {
+                return TypedResults.Json(
+                    new ErrorResponse(
+                        "weather_data_unavailable",
+                        "Live weather forecast data is temporarily unavailable."),
+                    statusCode: StatusCodes.Status503ServiceUnavailable);
+            }
+        })
+    .WithName("GetHistoricalWeatherForecast");
 
 app.Run();
 
