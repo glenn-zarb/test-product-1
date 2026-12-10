@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZjJ+ZluIC4k=",
+  "dgSpecHash": "dsabi8p+JTE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
+  "projectFilePath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\7f0da3979772527ca58764c57ea3a11c\\7f0da397-9772-527c-a587-64c57ea3a11c\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ZarbGle\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\ZarbGle\\.nuget\\packages\\microsoft.aspnetcore.mvc.testing\\11.0.0\\microsoft.aspnetcore.mvc.testing.11.0.0.nupkg.sha512",

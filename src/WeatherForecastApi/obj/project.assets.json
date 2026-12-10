@@ -89,11 +89,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
+      "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\7f0da3979772527ca58764c57ea3a11c\\7f0da397-9772-527c-a587-64c57ea3a11c\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
       "projectName": "WeatherForecastApi",
-      "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
+      "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\7f0da3979772527ca58764c57ea3a11c\\7f0da397-9772-527c-a587-64c57ea3a11c\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
       "packagesPath": "C:\\Users\\ZarbGle\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\obj\\",
+      "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\7f0da3979772527ca58764c57ea3a11c\\7f0da397-9772-527c-a587-64c57ea3a11c\\repo\\src\\WeatherForecastApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
