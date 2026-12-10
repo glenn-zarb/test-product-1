@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj": {}
+    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj": {
+    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
+        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
         "projectName": "WeatherForecastApi",
-        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
+        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
         "packagesPath": "C:\\Users\\ZarbGle\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\obj\\",
+        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -522,14 +522,14 @@
         }
       }
     },
-    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj": {
+    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
         "projectName": "WeatherForecastApi.Tests",
-        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
+        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\WeatherForecastApi.Tests.csproj",
         "packagesPath": "C:\\Users\\ZarbGle\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\tests\\WeatherForecastApi.Tests\\obj\\",
+        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\tests\\WeatherForecastApi.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -551,8 +551,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj": {
-                "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj"
+              "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj": {
+                "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\c4d8d02ad237529aa14b377a6d134b36\\c4d8d02a-d237-529a-a14b-377a6d134b36\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj"
               }
             }
           }

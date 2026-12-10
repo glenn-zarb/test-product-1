@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WeatherForecastApi.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d92ed6c9507bd9a391b5888895347ffb70ecf922")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+084c6741471aaa324b9ca6ee10103cc0dae05f88")]
 [assembly: System.Reflection.AssemblyProductAttribute("WeatherForecastApi.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WeatherForecastApi.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
