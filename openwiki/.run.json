@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "runId": "6c7db374-523f-42a3-ad8d-f2d1b1888c75",
+  "mode": "init",
+  "phase": "generating",
+  "startedAt": "2026-12-10T14:07:34.309Z",
+  "language": "en",
+  "languageChanged": false,
+  "requiredRewritePages": [],
+  "initialPages": [],
+  "sourceFingerprint": "sha256:f5aa7e4ac83f342d0533ffa725b8c6ecc0e68ae911374752c36c6ba26138b28a",
+  "targetGitHead": "3c34f893b2dc8a4c33e6189117fd4f0da8e5978c",
+  "actor": {
+    "producerActor": "copilot",
+    "metadataModel": "host-agent/copilot"
+  },
+  "previousLastUpdate": null,
+  "beforeContentSnapshot": "ffa63583dfa6706b87d284b86b0d693a161e4840aad2c5cf6b5d27c3b9621f7d",
+  "preparedWiki": {
+    "generatedProvenance": []
+  },
+  "plan": {
+    "pages": [
+      {
+        "id": "a0fb0bb2-6d21-43ed-811c-f7d4d20fd08d",
+        "path": "/openwiki/api/weather-forecast-endpoints.md",
+        "title": "Weather Forecast Endpoints",
+        "purpose": "Document request/response contracts and error behavior for /weatherforecast and /weatherforecast/history.",
+        "seedPaths": [
+          "README.md",
+          "src/WeatherForecastApi/Models/ErrorResponse.cs",
+          "src/WeatherForecastApi/Models/WeatherForecastResponse.cs",
+          "src/WeatherForecastApi/Program.cs"
+        ],
+        "relatedPages": [],
+        "instructions": [],
+        "status": "pending"
+      },
+      {
+        "id": "c4148cee-4e7d-418d-b222-9f48cadb2723",
+        "path": "/openwiki/architecture/weather-provider-client.md",
+        "title": "Weather Provider Client Architecture",
+        "purpose": "Explain provider abstraction, live upstream calls, mapping rules, and failure translation for current and historical weather.",
+        "seedPaths": [
+          "src/WeatherForecastApi/Services/IWeatherProviderClient.cs",
+          "src/WeatherForecastApi/Services/WeatherProviderClient.cs",
+          "src/WeatherForecastApi/Services/WeatherProviderUnavailableException.cs"
+        ],
+        "relatedPages": [],
+        "instructions": [],
+        "status": "pending"
+      },
+      {
+        "id": "034123d5-5aef-415e-a7f0-7812f1355b11",
+        "path": "/openwiki/configuration/weather-provider-options.md",
+        "title": "Weather Provider Configuration",
+        "purpose": "Describe required WeatherProvider options, startup validation, and runtime implications.",
+        "seedPaths": [
+          "README.md",
+          "src/WeatherForecastApi/Options/WeatherProviderOptions.cs",
+          "src/WeatherForecastApi/Program.cs"
+        ],
+        "relatedPages": [],
+        "instructions": [],
+        "status": "pending"
+      },
+      {
+        "id": "4e18d18e-f0b0-41a3-8c7d-8ea6cdc0819e",
+        "path": "/openwiki/testing/weather-forecast-endpoints.md",
+        "title": "Endpoint Test Coverage",
+        "purpose": "Summarize integration test coverage for happy-path, validation, and upstream-failure scenarios across both endpoints.",
+        "seedPaths": [
+          "tests/WeatherForecastApi.Tests/WeatherForecastEndpointTests.cs"
+        ],
+        "relatedPages": [],
+        "instructions": [],
+        "status": "pending"
+      },
+      {
+        "id": "f58abccd-fc86-42c2-b4f5-7c77bf139ff4",
+        "path": "/openwiki/quickstart.md",
+        "title": "Quickstart",
+        "purpose": "Explain how to configure, run, and validate the Weather Forecast API locally, including current and historical endpoints.",
+        "seedPaths": [
+          "README.md",
+          "src/WeatherForecastApi/Program.cs"
+        ],
+        "relatedPages": [],
+        "instructions": [],
+        "status": "pending"
+      }
+    ],
+    "deletePages": [],
+    "deferredClaimPages": []
+  }
+}
