@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:61c76209f8a3f0ff35e941aad690b8747f01e6ccb029914c753d002c3a46f132",
+  "pageVersion": "sha256:ba036163975ab808a591e704cbc5efbe174b5ea2a6e8d4bbc07cfcfa10a39b1b",
   "claims": [
     {
       "id": "claim_dcf33692c7aa4ba38b4a5ec357204a63",
@@ -8,7 +8,7 @@
       "evidence": [
         {
           "resource": "repo://src/WeatherForecastApi/Program.cs",
-          "version": "repo-file-v1:sha256:869b20443042242b0c03e22764840970158ce8046875826b9faacf623b6ffe86"
+          "version": "repo-file-v1:sha256:ce9442a9c78c4a230221ee8cec9b8a39c0214d5bef3d49983d4d64d562936599"
         }
       ]
     },
@@ -18,11 +18,11 @@
       "evidence": [
         {
           "resource": "repo://src/WeatherForecastApi/Program.cs",
-          "version": "repo-file-v1:sha256:869b20443042242b0c03e22764840970158ce8046875826b9faacf623b6ffe86"
+          "version": "repo-file-v1:sha256:ce9442a9c78c4a230221ee8cec9b8a39c0214d5bef3d49983d4d64d562936599"
         },
         {
           "resource": "repo://tests/WeatherForecastApi.Tests/WeatherForecastEndpointTests.cs",
-          "version": "repo-file-v1:sha256:25614646ae5c8d409aba69fc28c85b3f736c31347ce6c9e25c5d8daa07ca9a27"
+          "version": "repo-file-v1:sha256:c18468cd4ee51f1500c405617127dea23086eb07e287bd149d747faae37bcbdd"
         }
       ]
     },
@@ -56,7 +56,7 @@
       "evidence": [
         {
           "resource": "repo://src/WeatherForecastApi/Program.cs",
-          "version": "repo-file-v1:sha256:869b20443042242b0c03e22764840970158ce8046875826b9faacf623b6ffe86"
+          "version": "repo-file-v1:sha256:ce9442a9c78c4a230221ee8cec9b8a39c0214d5bef3d49983d4d64d562936599"
         },
         {
           "resource": "repo://src/WeatherForecastApi/Services/WeatherProviderClient.cs",
@@ -64,13 +64,45 @@
         },
         {
           "resource": "repo://tests/WeatherForecastApi.Tests/WeatherForecastEndpointTests.cs",
-          "version": "repo-file-v1:sha256:25614646ae5c8d409aba69fc28c85b3f736c31347ce6c9e25c5d8daa07ca9a27"
+          "version": "repo-file-v1:sha256:c18468cd4ee51f1500c405617127dea23086eb07e287bd149d747faae37bcbdd"
+        }
+      ]
+    },
+    {
+      "id": "claim_166f4dbae34a4ac98e455439e9d9e270",
+      "statement": "GET /random is implemented in Program.cs with optional min, max, and count query parameters defaulting to 0, 100, and 1, and it rejects min > max with invalid_range plus count values outside 1..100 with invalid_count.",
+      "evidence": [
+        {
+          "resource": "repo://src/WeatherForecastApi/Program.cs#L106-L128",
+          "version": "repo-lines-v1:sha256:36380aa2d9d16a368cd9f679618095f8fd7a209e4fe0c9b3f7b17c77ffab7a6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlOTY2NDgwYWEzNzAxMGQxNzkyYTdhMTA0NzdlYjQ1NjIzMGU2MTY3NGRjMzc5YTkwYmRjY2VkMGZiNWRhODEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5ZWQ5MDA4YTliZGU4MDIzMTE5ODA0NmNlYWE4YzAzZDIyZTEwZTAwYTFmNTM0NDIzMWE1MzEyNWFhZGQ2YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1MzJjMjQ0MDIzY2FjMmRiNzQzZTZiM2YzOWQ2NTEyNWJhODVhNjNiNGU5NzhlZmZiMzg4Y2Y4MjJjMWIwYTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI5ZTM3ZmIyMzM3MWEyMWQ4OTZhMDQ3YjBkYTViNjQ2N2ZjMmY5YmJjOGM1Zjc0MzQ5ZmMwMDUwNjYxNzQ4N2UifQ"
+        },
+        {
+          "resource": "repo://tests/WeatherForecastApi.Tests/WeatherForecastEndpointTests.cs#L265-L341",
+          "version": "repo-lines-v1:sha256:bc3497e3bf8e4c36fb866461f1dae03228f8bb3c7d1f353be203b90a89f29b08:eyJzZWxlY3RlZExpbmVDb3VudCI6NzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyODY5YzRhNDFmMmY4ZDg1ZjRlMzQ5YzhmM2ZkOWY4NzIxYmU4YTRlNDdiOTJhNDQ3YTRiYTNhYzJjMjU5NzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczMWJhZmE0NmQzODEwYWNkZDU5ZDVhZWZlODk3Y2I3OTBlM2QyZTI2NGM3YTA4OTM0MGY0ZjEzOTJjYjA2OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiN2NiMDU4M2ZlMDhkOGE1MTIwN2RmYzA2OGUyNWQzZTE4YWUzYTQ2MWY0NzU2YzJiYmQyZTViYjI4MjUwZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiN2NiMDU4M2ZlMDhkOGE1MTIwN2RmYzA2OGUyNWQzZTE4YWUzYTQ2MWY0NzU2YzJiYmQyZTViYjI4MjUwZTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_415e0faafe4745679409111298a8404c",
+      "statement": "The /random success payload is RandomNumbersResponse containing an integer array Values; the handler generates each value using Random.Shared.NextInt64(minimum, (long)maximum + 1), so output uses inclusive bounds and returns exactly count values.",
+      "evidence": [
+        {
+          "resource": "repo://src/WeatherForecastApi/Models/RandomNumbersResponse.cs#L1-L3",
+          "version": "repo-lines-v1:sha256:194b3affb046e5fe20f6bdadfd03de55476911833a7516f2d2925c66de957c03:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTc1YjJhZTI3MGExY2ZmYjg2NDFlYzcwMDhlOTc3YjhmYmVlMzY5M2I3NjVhM2Q0ZWRmNWVlNjk0Mjk4MTRjYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQyYjQ3YzMxYTMzNDUwOGExZGEzZmFlOTkxYmM3NzgwODVjNTg3YWRhNzI3Njk3YzE5NWQ3ZjkyYWVjZGIwMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://src/WeatherForecastApi/Program.cs#L131-L137",
+          "version": "repo-lines-v1:sha256:b6e0419b64cc482aceb6da1968720eaa7854d5a02ac1d84b7c580f24a098ee45:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWNiZTQ1OTY4MTQ1MGU5MzQzOGZiZTI3MDNhMzJmNGE4ZDBiZDU2OGE1YjlmODQ2OWUxMGY5MDc2OWQ5MTUwMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTk4OTIyYTVmN2I4MGRmY2NkNjBiNmFmZmNmZTg1ZjljYWQ0ZDMyMjg4ZWRlZDBiZDI1OWRlYzY5MzgzYjJkYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTUxOGE5ODJlMjYzNTQxOWRhMTEyNDdlMjI3N2U1MTA4MjE3YTkwOWUzMGRkMzNlN2EyZTk4ZWRjNzk0ZjJlMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWJjMGFmMzkyOTdmNjY2NmIzMGQyM2NhYzA5MWIxZGMwM2FlMWRiNTgwMTYwOWVkODJhY2RiMTBhMDhhY2YxNyJ9"
+        },
+        {
+          "resource": "repo://tests/WeatherForecastApi.Tests/WeatherForecastEndpointTests.cs#L297-L309",
+          "version": "repo-lines-v1:sha256:7ca0f5e4a0629685aa66d273784983830f0d8146d51d98f779049fd213ab51bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM3MzM0YWExMTU5MjNlNGE0NjlhNGI1ZjM2NWJlZmFjM2Y2Njk4MTgzMTYzMGZkYmRkNGRjNmFjYzk2MjEyNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzNDQ3OWVkN2JjNzY0YmEwMGMwYzBiZDEwN2M0MzI5Y2E2OTQ1NWYwYTU1OTMyZmIxZDAxYzkwY2FiM2I5N2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiN2NiMDU4M2ZlMDhkOGE1MTIwN2RmYzA2OGUyNWQzZTE4YWUzYTQ2MWY0NzU2YzJiYmQyZTViYjI4MjUwZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNiN2NiMDU4M2ZlMDhkOGE1MTIwN2RmYzA2OGUyNWQzZTE4YWUzYTQ2MWY0NzU2YzJiYmQyZTViYjI4MjUwZTIifQ"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-10T14:44:59.200Z"
+    "at": "2026-12-10T16:54:22.277Z"
   }
 }
