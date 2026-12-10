@@ -1,3 +1,4 @@
+using System.Globalization;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.Extensions.Options;
 using WeatherForecastApi.Models;
@@ -30,6 +31,47 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.MapGet(
+        "/weatherhistory",
+        async Task<Results<Ok<WeatherHistoryResponse>, BadRequest<ErrorResponse>, JsonHttpResult<ErrorResponse>>> (
+            string? location,
+            string? date,
+            IWeatherProviderClient weatherProviderClient,
+            CancellationToken cancellationToken) =>
+        {
+            if (string.IsNullOrWhiteSpace(location))
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_location", "A non-empty 'location' query value is required."));
+            }
+
+            if (!DateOnly.TryParseExact(
+                    date,
+                    "yyyy-MM-dd",
+                    CultureInfo.InvariantCulture,
+                    DateTimeStyles.None,
+                    out var parsedDate))
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_date", "A valid 'date' query value in yyyy-MM-dd format is required."));
+            }
+
+            try
+            {
+                var history = await weatherProviderClient.GetHistoryAsync(location, parsedDate, cancellationToken);
+                return TypedResults.Ok(history);
+            }
+            catch (WeatherProviderUnavailableException)
+            {
+                return TypedResults.Json(
+                    new ErrorResponse(
+                        "weather_data_unavailable",
+                        "Live historical weather data is temporarily unavailable."),
+                    statusCode: StatusCodes.Status503ServiceUnavailable);
+            }
+        })
+    .WithName("GetWeatherHistory");
 
 app.MapGet(
         "/weatherforecast",

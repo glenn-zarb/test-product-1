@@ -14,6 +14,176 @@ namespace WeatherForecastApi.Tests;
 
 public sealed class WeatherForecastEndpointTests
 {
+    [Theory]
+    [InlineData("/weatherhistory?date=2026-12-01")]
+    [InlineData("/weatherhistory?location=&date=2026-12-01")]
+    public async Task GetWeatherHistory_LocationMissingOrEmpty_ReturnsBadRequest(string requestPath)
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync(requestPath);
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("invalid_location", payload.Code);
+    }
+
+    [Theory]
+    [InlineData("/weatherhistory?location=Berlin")]
+    [InlineData("/weatherhistory?location=Berlin&date=12-01-2026")]
+    public async Task GetWeatherHistory_DateMissingOrInvalid_ReturnsBadRequest(string requestPath)
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync(requestPath);
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("invalid_date", payload.Code);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_ProviderReturnsData_ReturnsOkWithMappedPayload()
+    {
+        using var factory = CreateFactory((request, _) =>
+        {
+            Assert.Equal("/v1/history.json", request.RequestUri?.AbsolutePath);
+            Assert.Contains("q=Berlin", request.RequestUri?.Query, StringComparison.Ordinal);
+            Assert.Contains("dt=2026-12-01", request.RequestUri?.Query, StringComparison.Ordinal);
+
+            const string providerPayload = """
+                                           {
+                                             "location": { "name": "Berlin" },
+                                             "forecast": {
+                                               "forecastday": [
+                                                 {
+                                                   "date": "2026-12-01",
+                                                   "day": {
+                                                     "avgtemp_c": 10.3,
+                                                     "maxwind_kph": 21.2,
+                                                     "totalprecip_mm": 4.1,
+                                                     "condition": { "text": "Light rain" }
+                                                   }
+                                                 }
+                                               ]
+                                             }
+                                           }
+                                           """;
+
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent(providerPayload)
+            });
+        });
+
+        using var client = factory.CreateClient();
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<WeatherHistoryResponse>();
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("Berlin", payload.Location);
+        Assert.Equal(new DateOnly(2026, 12, 1), payload.Date);
+        Assert.Equal(10.3m, payload.AverageTemperatureC);
+        Assert.Equal(21.2m, payload.MaxWindKph);
+        Assert.Equal(4.1m, payload.TotalPrecipitationMm);
+        Assert.Equal("Light rain", payload.Summary);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_UpstreamTimeout_ReturnsServiceUnavailable()
+    {
+        using var factory = CreateFactory((_, _) => throw new TaskCanceledException("Simulated timeout."));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("weather_data_unavailable", payload.Code);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_UpstreamNetworkFailure_ReturnsServiceUnavailable()
+    {
+        using var factory = CreateFactory((_, _) => throw new HttpRequestException("Simulated network failure."));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("weather_data_unavailable", payload.Code);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_UpstreamNonSuccessStatus_ReturnsServiceUnavailable()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.BadGateway)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("weather_data_unavailable", payload.Code);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_UpstreamParseFailure_ReturnsServiceUnavailable()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent("{not valid json")
+            }));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("weather_data_unavailable", payload.Code);
+    }
+
+    [Fact]
+    public async Task GetWeatherHistory_UpstreamMissingFields_ReturnsServiceUnavailable()
+    {
+        using var factory = CreateFactory((_, _) =>
+        {
+            const string providerPayload = """
+                                           {
+                                             "location": { "name": "Berlin" },
+                                             "forecast": { "forecastday": [] }
+                                           }
+                                           """;
+
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent(providerPayload)
+            });
+        });
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/weatherhistory?location=Berlin&date=2026-12-01");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("weather_data_unavailable", payload.Code);
+    }
+
     [Fact]
     public async Task GetWeatherForecast_ProviderReturnsData_ReturnsOkWithMappedPayload()
     {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "3vEMVxwwpH0=",
+  "dgSpecHash": "SHFv4nZ6ves=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\8920f8162f1f594d8b500e95052bdc1f\\8920f816-2f1f-594d-8b50-0e95052bdc1f\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
+  "projectFilePath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\664e8b5430e655a5b490acadeaf04d9d\\664e8b54-30e6-55a5-b490-acadeaf04d9d\\repo\\src\\WeatherForecastApi\\WeatherForecastApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ZarbGle\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
     "C:\\Users\\ZarbGle\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
