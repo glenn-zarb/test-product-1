@@ -262,6 +262,86 @@ public sealed class WeatherForecastEndpointTests
     }
 
     [Fact]
+    public async Task GetRandom_AllQueryParametersOmitted_ReturnsSingleValueInDefaultRange()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/random");
+        var payload = await response.Content.ReadFromJsonAsync<RandomNumbersResponse>();
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Single(payload.Values);
+        Assert.InRange(payload.Values[0], 0, 100);
+    }
+
+    [Fact]
+    public async Task GetRandom_CountOmitted_ReturnsSingleValueWithinProvidedRange()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/random?min=5&max=9");
+        var payload = await response.Content.ReadFromJsonAsync<RandomNumbersResponse>();
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Single(payload.Values);
+        Assert.InRange(payload.Values[0], 5, 9);
+    }
+
+    [Fact]
+    public async Task GetRandom_ExplicitBoundsAndCount_ReturnsRequestedCountWithinRange()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/random?min=5&max=9&count=3");
+        var payload = await response.Content.ReadFromJsonAsync<RandomNumbersResponse>();
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal(3, payload.Values.Length);
+        Assert.All(payload.Values, value => Assert.InRange(value, 5, 9));
+    }
+
+    [Fact]
+    public async Task GetRandom_MinGreaterThanMax_ReturnsBadRequestWithInvalidRange()
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync("/random?min=10&max=5");
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("invalid_range", payload.Code);
+    }
+
+    [Theory]
+    [InlineData("/random?count=0")]
+    [InlineData("/random?count=101")]
+    public async Task GetRandom_InvalidCount_ReturnsBadRequestWithInvalidCount(string requestPath)
+    {
+        using var factory = CreateFactory((_, _) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)));
+        using var client = factory.CreateClient();
+
+        var response = await client.GetAsync(requestPath);
+        var payload = await response.Content.ReadFromJsonAsync<ErrorResponse>();
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.NotNull(payload);
+        Assert.Equal("invalid_count", payload.Code);
+    }
+
+    [Fact]
     public void CreateClient_MissingWeatherProviderSettings_FailsStartup()
     {
         using var factory = new WebApplicationFactory<Program>()

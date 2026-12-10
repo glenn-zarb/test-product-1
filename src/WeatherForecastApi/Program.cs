@@ -102,6 +102,42 @@ app.MapGet(
         })
     .WithName("GetWeatherForecast");
 
+app.MapGet(
+        "/random",
+        Results<Ok<RandomNumbersResponse>, BadRequest<ErrorResponse>> (int? min, int? max, int? count) =>
+        {
+            var minimum = min ?? 0;
+            var maximum = max ?? 100;
+            var requestedCount = count ?? 1;
+
+            if (minimum > maximum)
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_range", "'min' must be less than or equal to 'max'."));
+            }
+
+            if (requestedCount < 1)
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_count", "'count' must be greater than or equal to 1."));
+            }
+
+            if (requestedCount > 100)
+            {
+                return TypedResults.BadRequest(
+                    new ErrorResponse("invalid_count", "'count' must be less than or equal to 100."));
+            }
+
+            var values = new int[requestedCount];
+            for (var index = 0; index < requestedCount; index++)
+            {
+                values[index] = (int)Random.Shared.NextInt64(minimum, (long)maximum + 1);
+            }
+
+            return TypedResults.Ok(new RandomNumbersResponse(values));
+        })
+    .WithName("GetRandomNumbers");
+
 app.Run();
 
 public partial class Program;
