@@ -1,8 +1,0 @@
-<Solution>
-  <Folder Name="/src/">
-    <Project Path="src/WeatherForecastApi/WeatherForecastApi.csproj" />
-  </Folder>
-  <Folder Name="/tests/">
-    <Project Path="tests/WeatherForecastApi.Tests/WeatherForecastApi.Tests.csproj" />
-  </Folder>
-</Solution>
