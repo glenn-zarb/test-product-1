@@ -20,6 +20,7 @@ dotnet test
 |---|---|
 | `src/` | Application and library projects |
 | `tests/` | Test projects |
+| `src/Mobby.Counter.Domain/` | Domain-layer project; home for counter business concepts and rules |
 | `Mobby.Counter.slnx` | Solution file (XML format) |
 | `Directory.Build.props` | Shared MSBuild settings for all projects (target framework `net11.0`, nullable, analyzers) |
 | `Directory.Packages.props` | Central package management: all NuGet versions are set here |
@@ -30,6 +31,14 @@ dotnet test
 `src/` and `tests/` each contain a `.gitkeep` file so Git keeps the folders while they are empty. It can be deleted once a folder holds a project.
 
 `Directory.Build.props` enables `TreatWarningsAsErrors` and `EnforceCodeStyleInBuild`, so `.editorconfig` rules configured as warnings are enforced during `dotnet build`.
+
+## Domain layer baseline
+
+`Mobby.Counter.Domain` is the canonical domain layer baseline for this solution. Counter business concepts and business rules belong in this project, while persistence and transport concerns must stay outside it.
+
+```bash
+dotnet sln Mobby.Counter.slnx list
+```
 
 ## Adding a project
 
