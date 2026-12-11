@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3af1283e9e73bf84da8638a1baa4dc5e5cca1bbae155c969e4ee8aae1a6675fb",
+  "claims": [
+    {
+      "id": "claim_391d3a9878e3483096102ccb6739a517",
+      "statement": "The repository pins .NET SDK `11.0.100` and allows feature-band roll forward through `global.json`.",
+      "evidence": [
+        {
+          "resource": "repo://global.json#L3-L4",
+          "version": "repo-lines-v1:sha256:c1cc03726e3eec6fe2bd56f04aace4e0ae3a540ddd701b639185a92d4f8d4014:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTM3NDZjYjM4NzYxNjYzMDI0YzdjMjEyMjgzNmI4MDE5MjM0YTBjMjBhYmQzZWI0NzM0Nzc2YWJhNTY0ZjMxNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VjZDk2NWJkY2U5N2I3YTc3OWNhMDc3MzYyMjQyNmEyODY3OGM1NGFjNjgyOGU0NGQwN2NkYjQxODU1Mzc2MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjBjOWRlZWRkZmI1YmNjMTllMmI4ZDBjMGQ4YmY5NzQxOGYxY2M4NjQxZGJmNWJjMzI2NTRiZWFiNDVjYzU1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDA0MmY3NGY5YjI2OTU1ZDZhYTc5MTllODcwNjEyZTllOTJiMjFhNGNhZWUzZTM3NWQxMjY4YTFiYjQzOTJmNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2aaab39113984098a2ebc0cf0c4a35d0",
+      "statement": "Contributor bootstrap commands are `dotnet restore`, `dotnet build`, and `dotnet test` from the repository root.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L12-L14",
+          "version": "repo-lines-v1:sha256:09c3956f88cd11b81e15a257067038253fa6724de38208ba1b090d83a13a9a83:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTc2NTZmMDM4MDMxNmNmZTVmYjVhNDVkMWEzNWIyNzIxMmI3ZTdlOWIzYzg3YmE0ZDIxMTZkY2UwYmE3ZmExOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNhZWViYTNjNjdlZmEzZWJmZTk2ZjhhNTg2ZDZhOWMxZmQ1ODE1MjU3YTQxZTZlMjlkYTRjNGUzNTc2M2I5YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGRkMmI2NGNiYjc4MDZhZTQ5ZmFlMDgyYTc2ZTlkYjE2YzFiZGM5OWYxMzAyOTE0MzcwNDU5M2ViYzgwNGNkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGQ1Y2UxYzM1OWQ1NzVmMjU5ZGFmYWZiNzQ1NTliMjE3NGNkMmYxMmMyNjgxMzA1ZTZhOWNkNzE0ZDg4OTg4OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_16d23ea7b7bd45a2a0a7d8d35e5a4f08",
+      "statement": "The initial `Mobby.Counter.slnx` solution is present but empty, so projects are intended to be added incrementally.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.slnx#L1-L2",
+          "version": "repo-lines-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU0NjY5NTc5MzE3OWY0MmViZDg3YjQwNTE0YjE2YjA3ODI4MzJkZGFhMTExNGYxYTc0NzAyOGQ1ZTk1YjVhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmQzMmY2MDcxMjI5OTlkOTY4ZWQ4ODM4MTllZjYxZWIzM2Q2ZjQ1NDJjODJjYjNmYmRjMjZlNTA1ZGI5YWI3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f9228b2faa954b128781d1f0c72f3d4e",
+      "statement": "The repository keeps empty `src/` and `tests/` directories under version control using `.gitkeep` placeholders.",
+      "evidence": [
+        {
+          "resource": "repo://src/.gitkeep",
+          "version": "repo-file-v1:sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "resource": "repo://tests/.gitkeep",
+          "version": "repo-file-v1:sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "id": "claim_f1ff1daa23bd40a596832ca3e6b97d76",
+      "statement": "The documented extension workflow adds new class library and xUnit projects to `Mobby.Counter.slnx` with `dotnet sln ... add` commands.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L37-L41",
+          "version": "repo-lines-v1:sha256:d0b40c1d9e29b867ac431c7e69f8aad7e1cdab0a422f70990d7c5033dd9af281:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY4NjU0MTYwZjMxYjBmYTFmMGFlOTg4ZmU4NDA1YjZiYWNiNDg0MDgxYzBkMGRiY2JhNTEwZjBiMDc1N2M4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg5MWZmMzdhZmE4NWYxY2E1YjQ3ZDY4YzE3OGQwZjZjNjNkNmYxYjFjMzAxMjljYmZhZjc5ZWY1OThlMzJlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWM3ZWM5NjYyYjJlZTE1N2Q1YTEwMDU0OTVhODljMTM2ZGIxNjcxZjRjNDU0NTkwMTU3ODBiZjRlMjczYzYzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzExNTYwZGJkNGRmNDRiNmUzOWY0NzU1OTY4ZTUyOGQ0ODNjZWI2ZTU1Zjc3MWFjNTg2YjJlYzNhZTUyZDgwZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T13:26:58.350Z"
+  }
+}

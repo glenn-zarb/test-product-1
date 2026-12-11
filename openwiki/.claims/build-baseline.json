@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f85c8908c743394e4257b51d348a17121fb5bfb66420f4a964d0c2036b858cf1",
+  "claims": [
+    {
+      "id": "claim_336ccb9dabb6424cae06d5cd19a918b8",
+      "statement": "Repository-wide MSBuild defaults set `net11.0`, enable nullable and implicit usings, and enforce warnings/code-style checks as errors for projects under the repo root.",
+      "evidence": [
+        {
+          "resource": "repo://Directory.Build.props#L4-L10",
+          "version": "repo-lines-v1:sha256:07cd853788877ce8d60d32b4594817ec69f9f07ff709c0e627e2b014dc35ed87:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTE3OGY5ZTE1MWNmYjIwNmM5MmZiYTdkMTQxN2MzNGM0NjQ3MWIzYWM4NmRiZGI1NGRhZDAzYzYzMjRiMmIxOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDE5Yjk5OTRiNTM4NzMzYzc2N2Q4NWE0ODZlNzE4NzU3NTc3ZDg4Y2JiYjk2NjgyNTEyNjE3YzBjOWY3ZjVjYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI2OGQ5YmVlMjg3NzcwOWRkMzhjODIzN2QxN2VmZDg5M2VlNWYxN2I0MzBhZjRhNDg1YzE1NzQ0Y2NkMWMyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGYwNjkyYmY0M2VlYjM1OTkyZGQ0ZmVmZjU2M2E4MjBjOTk0ZjgyNWViMWIyNDI0MDQ2ZmNmMTMyMjc0Mjc3YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_37d60c2e886b4a5699ad4007acc3d0ae",
+      "statement": "Central package management and transitive pinning are enabled so package versions are managed from `Directory.Packages.props` instead of per-project version declarations.",
+      "evidence": [
+        {
+          "resource": "repo://Directory.Packages.props#L4-L5",
+          "version": "repo-lines-v1:sha256:948856270606a56200c9fb32ccc8035c5da8bce2e466f91ce3085b1f1ba66b9f:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmI4NGFmMWY1Yzk0MzBmYTI4N2JkMWJiZjA5OGVhNTA3MjMxZTA1ZjdlNjAwOTBjZmIzYmZlNGUzZDkxNDczMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjkwZDhhYTQ0ZGMwMWE2OWY0Mjg5M2QzMjljNWNkNDViM2RlMzZmYzYxZDcyZTViNjYzYjJkNzhlZWQ2N2IyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjI2OGQ5YmVlMjg3NzcwOWRkMzhjODIzN2QxN2VmZDg5M2VlNWYxN2I0MzBhZjRhNDg1YzE1NzQ0Y2NkMWMyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjQ0ZGEwM2IyN2EyY2EwOTZkMTYyZjNmZWM1MzAzZTk4YWE2N2JmMWEyMjljNmYyYmM4ZmNhOGQ1MzJmZDcxYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3f6288527464297af3c2da64ba9de9d",
+      "statement": "Repository hygiene rules exclude generated build and IDE artifacts like `bin/`, `obj/`, and `.vs/` from version control.",
+      "evidence": [
+        {
+          "resource": "repo://.gitignore#L33-L39",
+          "version": "repo-lines-v1:sha256:d61704500002b1c691463f6c693f00cd6b0a741617ad24959befcf180e6cb668:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJkMzAxMzNhOTZjYjhkMmM5OGY5MTZkM2MzYjdkOTE4YzU3Njc5NGZiYjFlYmEwMWVkZjc5NGQ1ZmNkZjU5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQ3NTNmYmI0ZGU2Y2MyYzBhZWMwMjM0M2EyOTFiYjY3OTM2NTYxNzg5OGJlM2ZhMDZjZWI1NWE3YWViNzA0MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJiNmFjMzhkNWYzZTg0YzY0NmYyMzQzNzMwODBiYWFhNGEzYzgwM2EyYjQ2ZWYzZjZlM2ZiZTVmZTcxYzQ4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmIyNDBmMjY5ZGNjODY5OGRjYmQ1ZGIyMDQwOWRmYWQ0MTU2YmQwMjg0OWQ5YzhiYzI3NDEzZWNmZGJkZDgzNCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T13:26:58.350Z"
+  }
+}
