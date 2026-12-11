@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:883a82647309ea9093d87f876e63b5c3e2508dbf2a21d5cef7767f02dd120e5c",
+  "claims": [
+    {
+      "id": "claim_5d1aff67435549deb6c30f5e6cc7964e",
+      "statement": "Contributors can run dotnet solution commands against Mobby.Counter.slnx from the repository root.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.slnx",
+          "version": "repo-file-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b"
+        },
+        {
+          "resource": "repo://openspec/specs/mobby-counter-solution/spec.md",
+          "version": "repo-file-v1:sha256:c723f9d657f24efc4e16f186d5581f61e6980e0b066df8a8272ec4eef15b5fde"
+        }
+      ]
+    },
+    {
+      "id": "claim_e4722a3ea5c94925ab77a0070a0c73e0",
+      "statement": "The current Mobby.Counter solution scaffold is minimal and may not contain projects yet.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.slnx",
+          "version": "repo-file-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b"
+        },
+        {
+          "resource": "repo://openspec/changes/archive/2026-12-11-create-mobby-counter-solution/design.md",
+          "version": "repo-file-v1:sha256:3dfc908123ea3997b82cc58fac1c3c7b10fe20ee9977190b4754861296f78f8c"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T12:31:10.199Z"
+  }
+}

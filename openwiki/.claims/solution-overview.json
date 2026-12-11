@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d1e1e7b6761afea159599c570e039387155ee6d573fdea010d85363bf64994e2",
+  "claims": [
+    {
+      "id": "claim_0d37e622aee5487db296b6621e59390a",
+      "statement": "The repository defines its product solution identity as Mobby.Counter and stores it in the root-level file Mobby.Counter.slnx.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.slnx",
+          "version": "repo-file-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b"
+        },
+        {
+          "resource": "repo://openspec/specs/mobby-counter-solution/spec.md",
+          "version": "repo-file-v1:sha256:c723f9d657f24efc4e16f186d5581f61e6980e0b066df8a8272ec4eef15b5fde"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ff6723a0a324e3ebdd3919cb1e34430",
+      "statement": "The Mobby.Counter solution is specified to be loadable via standard dotnet solution commands without manual repair steps.",
+      "evidence": [
+        {
+          "resource": "repo://openspec/changes/archive/2026-12-11-create-mobby-counter-solution/tasks.md",
+          "version": "repo-file-v1:sha256:8f27044d573b5478da25d611a987e69ff42e4380a12dd3b0b6456a2ea2d36f27"
+        },
+        {
+          "resource": "repo://openspec/specs/mobby-counter-solution/spec.md",
+          "version": "repo-file-v1:sha256:c723f9d657f24efc4e16f186d5581f61e6980e0b066df8a8272ec4eef15b5fde"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T12:31:10.199Z"
+  }
+}
