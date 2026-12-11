@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:aa046b209ac754841c01eeab1b485a78a981e9082ee4b7c3b7d87d1c2a269c32",
+  "claims": [
+    {
+      "id": "claim_638fa4ea0cb344cb8fb48ddbdac02a44",
+      "statement": "The canonical solution file is Mobby.Counter.sln at repository root, and it includes the tests/Mobby.Counter.Bootstrap.Tests/Mobby.Counter.Bootstrap.Tests.csproj project.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.sln#L8-L8",
+          "version": "repo-lines-v1:sha256:b14e4fc715f5295a992cdc398fb0b4b5ad376acb07f0d82bfa055871a85c4866:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE0ZTRmYzcxNWY1Mjk1YTk5MmNkYzM5OGZiMGI0YjVhZDM3NmFjYjA3ZjBkODJiZmEwNTU4NzFhODVjNDg2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE0ZTRmYzcxNWY1Mjk1YTk5MmNkYzM5OGZiMGI0YjVhZDM3NmFjYjA3ZjBkODJiZmEwNTU4NzFhODVjNDg2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RjNmE2N2RkMjYwOWZiZjkxN2VjNDFhNWI1MGQzMDQ1ODI0MDU5N2FlZDM3MmJmOWUzNWMxZjY2MmUzMGZmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA0N2RkNmFkYjNmZmE3N2U0MTYzZDFkOGQwNjk0ZTkzZmMwYTlkMTljNzRlYzY4ZmM0ODA1OTg3YjhkYmViOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6d62ad6f93994986bc57b6f19da192c1",
+      "statement": "The bootstrap test project targets net11.0 and uses Microsoft.NET.Test.Sdk with xUnit and the Visual Studio xUnit runner package.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Bootstrap.Tests/Mobby.Counter.Bootstrap.Tests.csproj#L4-L14",
+          "version": "repo-lines-v1:sha256:8425c895aa165a3f7441b06ba3efd35d9f29b1e822be6df140fe09ce6d838047:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxNzhmOWUxNTFjZmIyMDZjOTJmYmE3ZDE0MTdjMzRjNDY0NzFiM2FjODZkYmRiNTRkYWQwM2M2MzI0YjJiMTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxMmQxM2NiYzhlODZhMzAxNDUyMDQ0OWExZTFjMDgxNmU0MTU5NDM0MmE1ODBiZmYzNmMyYWM4YmVkMDM5YWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFmYWFiYzBmMTkzNjNmY2U3Mzk5ODZiZmIyOWZhYjU4NjZkZmVhNWNiY2FjMGE5NzViNWY5MDhiMzUyOWE5ZWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkZWRlOTBhMDFkODc1N2QxM2EzOTczZTYwZjU3YWY0NTdiODE1YjMyMTEyOTE3ZjFiOWE4NWY0NTUwM2ZlMzQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_986e3e6b9e8e48a4b573bd08de5c8d4f",
+      "statement": "The bootstrap test suite includes a test that checks canonical root solution-file presence.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Bootstrap.Tests/UnitTest1.cs#L9-L9",
+          "version": "repo-lines-v1:sha256:e859d7be84bbef10bb56adc7cbb516b71c10b02dec498dee28232d03f4b362be:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTg1OWQ3YmU4NGJiZWYxMGJiNTZhZGM3Y2JiNTE2YjcxYzEwYjAyZGVjNDk4ZGVlMjgyMzJkMDNmNGIzNjJiZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTg1OWQ3YmU4NGJiZWYxMGJiNTZhZGM3Y2JiNTE2YjcxYzEwYjAyZGVjNDk4ZGVlMjgyMzJkMDNmNGIzNjJiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzAzYTdiOGVlYzE5YWJmZjg3YTNlYjU0OTQzYmY0Y2VkMDI3MGQ5NzdhZDY2YWQ4YzQ5NzZhYzc2NTI2NzBhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjA3ODIyZWMyYzE3OGJmMDM0ZWUzYjYwZWMzNWFiZDU1NGJmNDUzYjVkZjk2OWNiNGEzODMyMTM2ZGJmMjBjMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T12:15:31.395Z"
+  }
+}

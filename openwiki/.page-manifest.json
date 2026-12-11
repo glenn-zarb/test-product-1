@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/solution-bootstrap.md": {
+      "pageVersion": "sha256:9411ef304f85e32f2c805f8fd6c3761856b7f1f6f468769f5a15522ba3b8f6ba",
+      "completedBy": "copilot",
+      "completedRunId": "4c4b191f-3db6-4179-b42d-2f6c7ce09c81",
+      "gitHead": "c92c757c6df0a882dd4865ccfa40674aacb847aa",
+      "sourceFingerprint": "sha256:deb090302d0ce32d07aa0491cd81a2811c3d824e26916f7b9ba9cb855e5fc6c3"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:aa046b209ac754841c01eeab1b485a78a981e9082ee4b7c3b7d87d1c2a269c32",
+      "completedBy": "copilot",
+      "completedRunId": "4c4b191f-3db6-4179-b42d-2f6c7ce09c81",
+      "gitHead": "c92c757c6df0a882dd4865ccfa40674aacb847aa",
+      "sourceFingerprint": "sha256:deb090302d0ce32d07aa0491cd81a2811c3d824e26916f7b9ba9cb855e5fc6c3"
+    }
+  }
+}

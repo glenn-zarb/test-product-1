@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9411ef304f85e32f2c805f8fd6c3761856b7f1f6f468769f5a15522ba3b8f6ba",
+  "claims": [
+    {
+      "id": "claim_e19a5da161af43f5b5e3fd1746921bfd",
+      "statement": "The repository uses a single root solution file named Mobby.Counter.sln that includes the Mobby.Counter.Bootstrap.Tests project under tests/Mobby.Counter.Bootstrap.Tests.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.sln#L8-L8",
+          "version": "repo-lines-v1:sha256:b14e4fc715f5295a992cdc398fb0b4b5ad376acb07f0d82bfa055871a85c4866:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE0ZTRmYzcxNWY1Mjk1YTk5MmNkYzM5OGZiMGI0YjVhZDM3NmFjYjA3ZjBkODJiZmEwNTU4NzFhODVjNDg2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjE0ZTRmYzcxNWY1Mjk1YTk5MmNkYzM5OGZiMGI0YjVhZDM3NmFjYjA3ZjBkODJiZmEwNTU4NzFhODVjNDg2NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RjNmE2N2RkMjYwOWZiZjkxN2VjNDFhNWI1MGQzMDQ1ODI0MDU5N2FlZDM3MmJmOWUzNWMxZjY2MmUzMGZmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA0N2RkNmFkYjNmZmE3N2U0MTYzZDFkOGQwNjk0ZTkzZmMwYTlkMTljNzRlYzY4ZmM0ODA1OTg3YjhkYmViOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b3ad2bdda44f4aa09bf1c9cc87554a02",
+      "statement": "Bootstrap validation tests define Mobby.Counter.sln as the canonical solution filename and require the repository root to contain that canonical solution.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Bootstrap.Tests/UnitTest1.cs#L5-L18",
+          "version": "repo-lines-v1:sha256:24769fa2626bd050ef0d434343bce526c4c69c40bce36c5b724d2b298820b4a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4N2I4Y2EwYmFlZTM4MGFlNWM1MGM3ZmJlYzVkZWU3ODUxNDI3MDM0M2YxNmZlYWNkNGI0OTRjYjhjYTc5MmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MTlhNmRjYzA0ZTIxM2EzYzdhNzdhNDU2YjAxZTc2ZDFlZjc4Y2QwMGJiZWMxZDhmODE0NThmZTkzZWRjNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRjYTg3Y2M5ZjQwMDk4Y2M0ZjEyZGRjMGE0NDM2YjI4YTc2YmFiNTJhMzdjMDU5NmNkNjhhZGVjNWJkMGZmNzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVjNWQ4ODUzY2M4NmJlNTAxNjI0YjFhNzFmNWMyMmEwMmVjNThiMzk3ZmYxNTFiYTU5ZjA3ZTFiMzI5YjEzN2UifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_31f1be744e924ad5a2f8dea7e5fd0833",
+      "statement": "Bootstrap validation explicitly fails when the root has a differently named solution file or an additional solution file.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Bootstrap.Tests/UnitTest1.cs#L21-L39",
+          "version": "repo-lines-v1:sha256:651affe39fed22a6ae53ce66711850a4d8bdbe903660877da9be2f0eeeb84a42:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwZmFjZDA3NmFkMzI4NWMyMjI5MmYzMGIwMWE3OGZiNmFmNmZiZTliZjViZTQwMDJmNDcwYWNiZmExODM0MTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNiN2NiMDU4M2ZlMDhkOGE1MTIwN2RmYzA2OGUyNWQzZTE4YWUzYTQ2MWY0NzU2YzJiYmQyZTViYjI4MjUwZTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNlMTI0N2FhYmQxMzFkYzBkZjYxMTJjNzQ0NDExYmNlY2Y2NDNmMmEwZDA5YjU1ZTliMWE5YTBmNDViMmY2M2UifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T12:15:31.395Z"
+  }
+}
