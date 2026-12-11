@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:09ca01cc066410d43050f8ad69b80e61a7ad9e2064cc13c24760a869816cf69b",
+  "claims": [
+    {
+      "id": "claim_bdb56eb6a5094af3bcd63428152ae41a",
+      "statement": "The repository defines src/Mobby.Counter.Domain as the canonical domain-layer baseline where counter business concepts and rules belong.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:7b9c75bf018f3fe119412348965c89c27d32bc4fd4c99e673e998321a84f92bd"
+        },
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Mobby.Counter.Domain.csproj",
+          "version": "repo-file-v1:sha256:09fa19f5c61926b1144b047fc2c39594c69a92aad56ccfd3face68376f99f88a"
+        }
+      ]
+    },
+    {
+      "id": "claim_1c73ec179b9d47eb8d91245bc29c6b99",
+      "statement": "Entity<TKey> implements equality based on runtime type and Id, and exposes matching equality operators.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Base/Entity.cs",
+          "version": "repo-file-v1:sha256:bf27fb3c705706a74182809a3160506be90b34dd7b609d8d1004a743980b505a"
+        }
+      ]
+    },
+    {
+      "id": "claim_3e391ff97a124f6cbb90b4acd8dbae5f",
+      "statement": "AuditableEntity<TKey> implements IAuditableEntity and normalizes created/last-modified timestamps to UTC.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Base/AuditableEntity.cs",
+          "version": "repo-file-v1:sha256:08ed9ae337f9b4b1b11ce3cbe39c54708bc6627583aaefa3540e989d93ec4111"
+        },
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Interfaces/IAuditableEntity.cs",
+          "version": "repo-file-v1:sha256:dab822f9a3ec7beb191be36138240277fba5ec119802c70e4b304f17b95fd994"
+        }
+      ]
+    },
+    {
+      "id": "claim_948bb633a09c47148f453d0ddb145b6c",
+      "statement": "Lookup<TKey> enforces non-empty names and LookupResolver provides both non-throwing and throwing lookup-by-id paths.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Helpers/LookupResolver.cs",
+          "version": "repo-file-v1:sha256:8ba5990e08f38524682e84294e677768dfc1bd9fd6964f6c74b4da5fc6386aa3"
+        },
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Lookups/Lookup.cs",
+          "version": "repo-file-v1:sha256:47aa36e3be40e280c94f3c5deae270a9b0394f040790959fe0a234aede3dc7a3"
+        }
+      ]
+    },
+    {
+      "id": "claim_7d83fcf730c843d2b0336249caae6de9",
+      "statement": "Domain tests verify entity equality semantics and lookup resolver success and missing-id behavior.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Domain.Tests/Base/EntityTests.cs",
+          "version": "repo-file-v1:sha256:07de0bdc7684fe3a3d861d1fbf34441119e5462b49b4972d8835947aef993db4"
+        },
+        {
+          "resource": "repo://tests/Mobby.Counter.Domain.Tests/Helpers/LookupResolverTests.cs",
+          "version": "repo-file-v1:sha256:d246a68d81b6d78418cebe6a364a1087d4890b2df1d8074c4c6992e678a0fc6a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-11T16:01:01.185Z"
+  }
+}

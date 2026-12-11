@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:f85c8908c743394e4257b51d348a17121fb5bfb66420f4a964d0c2036b858cf1",
+  "pageVersion": "sha256:ac1e7392cc5682df7c6838c18d7ce48dcc1ef52891bd3e2a284c51a624fd6c9c",
   "claims": [
     {
       "id": "claim_336ccb9dabb6424cae06d5cd19a918b8",
@@ -31,10 +31,44 @@
           "version": "repo-lines-v1:sha256:d61704500002b1c691463f6c693f00cd6b0a741617ad24959befcf180e6cb668:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJkMzAxMzNhOTZjYjhkMmM5OGY5MTZkM2MzYjdkOTE4YzU3Njc5NGZiYjFlYmEwMWVkZjc5NGQ1ZmNkZjU5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQ3NTNmYmI0ZGU2Y2MyYzBhZWMwMjM0M2EyOTFiYjY3OTM2NTYxNzg5OGJlM2ZhMDZjZWI1NWE3YWViNzA0MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJiNmFjMzhkNWYzZTg0YzY0NmYyMzQzNzMwODBiYWFhNGEzYzgwM2EyYjQ2ZWYzZjZlM2ZiZTVmZTcxYzQ4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmIyNDBmMjY5ZGNjODY5OGRjYmQ1ZGIyMDQwOWRmYWQ0MTU2YmQwMjg0OWQ5YzhiYzI3NDEzZWNmZGJkZDgzNCJ9"
         }
       ]
+    },
+    {
+      "id": "claim_0d2cb9035c7e43ad8bce86f5b8bbf720",
+      "statement": "Repository-wide .NET defaults are centralized in Directory.Build.props, including net11.0, nullable, implicit usings, warning-as-error enforcement, and latest language/analyzer settings.",
+      "evidence": [
+        {
+          "resource": "repo://Directory.Build.props",
+          "version": "repo-file-v1:sha256:993305f293cda91425ea81309c9cbf653f51a28c7647c419f7cb7e3630dec08e"
+        }
+      ]
+    },
+    {
+      "id": "claim_2f9bf59c4ab64198a1e23828de509145",
+      "statement": "NuGet package versions are centrally managed and transitive package pinning is enabled in Directory.Packages.props, with test package versions declared there.",
+      "evidence": [
+        {
+          "resource": "repo://Directory.Packages.props",
+          "version": "repo-file-v1:sha256:c1bdb33b33002736e423a049c0c9dbbef95cc0acab7d54e48136eed5c552d3fd"
+        }
+      ]
+    },
+    {
+      "id": "claim_89b39c16dffd419fbbecc38bc9456263",
+      "statement": "The repository standardizes coding style via .editorconfig and ignores generated build/IDE outputs via .gitignore.",
+      "evidence": [
+        {
+          "resource": "repo://.editorconfig",
+          "version": "repo-file-v1:sha256:bf04a995a20d13c2e185707b0da4a3d27ac9657e97d3444a78734dcc9ff6f9f7"
+        },
+        {
+          "resource": "repo://.gitignore",
+          "version": "repo-file-v1:sha256:1c4b1f694ee8c546d5da0672d78b5aa3efa0a3ede3773682cb781846e99234c3"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-11T13:26:58.350Z"
+    "at": "2026-12-11T16:01:01.185Z"
   }
 }

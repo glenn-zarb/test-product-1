@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:3af1283e9e73bf84da8638a1baa4dc5e5cca1bbae155c969e4ee8aae1a6675fb",
+  "pageVersion": "sha256:1ce5c36bc17f6e871a3c7d715138ab0a6474f3aaaa24a8621425d5f0840cf73e",
   "claims": [
     {
       "id": "claim_391d3a9878e3483096102ccb6739a517",
@@ -23,16 +23,6 @@
       ]
     },
     {
-      "id": "claim_16d23ea7b7bd45a2a0a7d8d35e5a4f08",
-      "statement": "The initial `Mobby.Counter.slnx` solution is present but empty, so projects are intended to be added incrementally.",
-      "evidence": [
-        {
-          "resource": "repo://Mobby.Counter.slnx#L1-L2",
-          "version": "repo-lines-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU0NjY5NTc5MzE3OWY0MmViZDg3YjQwNTE0YjE2YjA3ODI4MzJkZGFhMTExNGYxYTc0NzAyOGQ1ZTk1YjVhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmQzMmY2MDcxMjI5OTlkOTY4ZWQ4ODM4MTllZjYxZWIzM2Q2ZjQ1NDJjODJjYjNmYmRjMjZlNTA1ZGI5YWI3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
-        }
-      ]
-    },
-    {
       "id": "claim_f9228b2faa954b128781d1f0c72f3d4e",
       "statement": "The repository keeps empty `src/` and `tests/` directories under version control using `.gitkeep` placeholders.",
       "evidence": [
@@ -51,14 +41,58 @@
       "statement": "The documented extension workflow adds new class library and xUnit projects to `Mobby.Counter.slnx` with `dotnet sln ... add` commands.",
       "evidence": [
         {
-          "resource": "repo://README.md#L37-L41",
+          "resource": "repo://README.md#L46-L50",
           "version": "repo-lines-v1:sha256:d0b40c1d9e29b867ac431c7e69f8aad7e1cdab0a422f70990d7c5033dd9af281:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY4NjU0MTYwZjMxYjBmYTFmMGFlOTg4ZmU4NDA1YjZiYWNiNDg0MDgxYzBkMGRiY2JhNTEwZjBiMDc1N2M4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg5MWZmMzdhZmE4NWYxY2E1YjQ3ZDY4YzE3OGQwZjZjNjNkNmYxYjFjMzAxMjljYmZhZjc5ZWY1OThlMzJlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWM3ZWM5NjYyYjJlZTE1N2Q1YTEwMDU0OTVhODljMTM2ZGIxNjcxZjRjNDU0NTkwMTU3ODBiZjRlMjczYzYzYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzExNTYwZGJkNGRmNDRiNmUzOWY0NzU1OTY4ZTUyOGQ0ODNjZWI2ZTU1Zjc3MWFjNTg2YjJlYzNhZTUyZDgwZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b4b720be27884ba381f3b33fcb99fd54",
+      "statement": "The pinned SDK baseline for the repository is defined in global.json as 11.0.100 with feature-band roll-forward enabled.",
+      "evidence": [
+        {
+          "resource": "repo://global.json",
+          "version": "repo-file-v1:sha256:4971d0f6b5e6951319f4623aef71f42ab61e52abb2dbd65a8b5881b51582e211"
+        }
+      ]
+    },
+    {
+      "id": "claim_377933236ee54c6cbe71e7645fb32b69",
+      "statement": "Mobby.Counter.slnx currently includes both src/Mobby.Counter.Domain/Mobby.Counter.Domain.csproj and tests/Mobby.Counter.Domain.Tests/Mobby.Counter.Domain.Tests.csproj.",
+      "evidence": [
+        {
+          "resource": "repo://Mobby.Counter.slnx",
+          "version": "repo-file-v1:sha256:15d7bf40b342ec30d1af5b2baca99334a6a371ea173614a3cc2118dcf992692b"
+        }
+      ]
+    },
+    {
+      "id": "claim_217c8e00a7b34f0ba9729863ccc20167",
+      "statement": "The recommended first-run workflow is dotnet restore, dotnet build, and dotnet test from the repository root.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:7b9c75bf018f3fe119412348965c89c27d32bc4fd4c99e673e998321a84f92bd"
+        }
+      ]
+    },
+    {
+      "id": "claim_08393467356f422c8700cdbc42efdae9",
+      "statement": "The domain project and domain test project exist under src/Mobby.Counter.Domain and tests/Mobby.Counter.Domain.Tests.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Domain/Mobby.Counter.Domain.csproj",
+          "version": "repo-file-v1:sha256:09fa19f5c61926b1144b047fc2c39594c69a92aad56ccfd3face68376f99f88a"
+        },
+        {
+          "resource": "repo://tests/Mobby.Counter.Domain.Tests/Mobby.Counter.Domain.Tests.csproj",
+          "version": "repo-file-v1:sha256:812e23a8bd8933248ec5dbccdc68aed3ab9460499209109d85228a7decd0b0ba"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-11T13:26:58.350Z"
+    "at": "2026-12-11T16:01:01.185Z"
   }
 }
