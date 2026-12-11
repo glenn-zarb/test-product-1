@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/build-baseline.md": {
+      "pageVersion": "sha256:f85c8908c743394e4257b51d348a17121fb5bfb66420f4a964d0c2036b858cf1",
+      "completedBy": "copilot",
+      "completedRunId": "59d140a1-4ab4-4c82-b84f-495b5dc5dee8",
+      "gitHead": "7759c7a113670ee94beded0e342940d1e1a0ffd5",
+      "sourceFingerprint": "sha256:7cdb2408a36f5255afa966f393a6a50912e3b64266dace8988534efe48a40a04"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:3af1283e9e73bf84da8638a1baa4dc5e5cca1bbae155c969e4ee8aae1a6675fb",
+      "completedBy": "copilot",
+      "completedRunId": "59d140a1-4ab4-4c82-b84f-495b5dc5dee8",
+      "gitHead": "7759c7a113670ee94beded0e342940d1e1a0ffd5",
+      "sourceFingerprint": "sha256:7cdb2408a36f5255afa966f393a6a50912e3b64266dace8988534efe48a40a04"
+    }
+  }
+}
