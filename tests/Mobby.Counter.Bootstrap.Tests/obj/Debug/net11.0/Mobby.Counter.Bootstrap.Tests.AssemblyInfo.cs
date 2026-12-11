@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mobby.Counter.Bootstrap.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+225f8673f71ab6a0112f13ecf87a5c1fb1f2c2c4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+283e9b9a4ad432f92fdd2ba0e1cbd7dcea82f5c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mobby.Counter.Bootstrap.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mobby.Counter.Bootstrap.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

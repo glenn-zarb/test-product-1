@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\78a3de8744425c70b1a6ee8a8db2d8c6\\78a3de87-4442-5c70-b1a6-ee8a8db2d8c6\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj": {}
+    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\61d87d6c86a85365a179ad42229c03c1\\61d87d6c-86a8-5365-a179-ad42229c03c1\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\78a3de8744425c70b1a6ee8a8db2d8c6\\78a3de87-4442-5c70-b1a6-ee8a8db2d8c6\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj": {
+    "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\61d87d6c86a85365a179ad42229c03c1\\61d87d6c-86a8-5365-a179-ad42229c03c1\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\78a3de8744425c70b1a6ee8a8db2d8c6\\78a3de87-4442-5c70-b1a6-ee8a8db2d8c6\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\61d87d6c86a85365a179ad42229c03c1\\61d87d6c-86a8-5365-a179-ad42229c03c1\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj",
         "projectName": "Mobby.Counter.Bootstrap.Tests",
-        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\78a3de8744425c70b1a6ee8a8db2d8c6\\78a3de87-4442-5c70-b1a6-ee8a8db2d8c6\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj",
+        "projectPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\61d87d6c86a85365a179ad42229c03c1\\61d87d6c-86a8-5365-a179-ad42229c03c1\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\Mobby.Counter.Bootstrap.Tests.csproj",
         "packagesPath": "C:\\Users\\ZarbGle\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\78a3de8744425c70b1a6ee8a8db2d8c6\\78a3de87-4442-5c70-b1a6-ee8a8db2d8c6\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\obj\\",
+        "outputPath": "C:\\Users\\ZarbGle\\AppData\\Local\\Temp\\factory-work\\61d87d6c86a85365a179ad42229c03c1\\61d87d6c-86a8-5365-a179-ad42229c03c1\\repo\\tests\\Mobby.Counter.Bootstrap.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
