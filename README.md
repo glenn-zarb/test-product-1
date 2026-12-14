@@ -1,8 +1,8 @@
 # Mobby.Counter
 
-`Mobby.Counter.slnx` is the product's .NET solution. It has no projects yet.
-`src/` is for application and library projects; `tests/` is for test projects.
-Each directory contains only a `.gitkeep` so it is present in a fresh checkout.
+`Mobby.Counter.slnx` includes `src/Mobby.Counter.Domain`, a class library
+reserved for domain rules. It has no package or project references and does
+not yet define counter operations. `tests/` is reserved for future test projects.
 
 ## Getting started
 
@@ -16,8 +16,9 @@ dotnet build
 dotnet test
 ```
 
-Until the first project is added, the list is empty and there is nothing to
-restore, build, or test.
+`dotnet sln list` lists `Mobby.Counter.Domain.csproj`. `dotnet build` produces
+`src/Mobby.Counter.Domain/bin/Debug/net11.0/Mobby.Counter.Domain.dll` without
+an application host or database. There are no tests to run yet.
 
 ## Adding a project
 
