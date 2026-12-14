@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T13:40:05.129Z",
-  "command": "init",
-  "gitHead": "4b2d9fca5c77ecd9a6434506dcf92d6a68b924c3",
+  "updatedAt": "2026-12-14T13:56:32.638Z",
+  "command": "update",
+  "gitHead": "07ddf82daa41f7323d81afd7562d8ab3275be340",
   "model": "host-agent/copilot",
   "status": "complete",
   "language": "en"
