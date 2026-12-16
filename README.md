@@ -1,8 +1,6 @@
 # Mobby.Counter
 
-`Mobby.Counter.slnx` is the product's .NET solution. It has no projects yet.
-`src/` is for application and library projects; `tests/` is for test projects.
-Each directory contains only a `.gitkeep` so it is present in a fresh checkout.
+The weather API returns the current temperature estimate for a latitude and longitude.
 
 ## Getting started
 
@@ -14,10 +12,41 @@ dotnet sln list
 dotnet restore
 dotnet build
 dotnet test
+dotnet run --project src/Mobby.Counter.Api -- --urls http://localhost:5080
 ```
 
-Until the first project is added, the list is empty and there is nothing to
-restore, build, or test.
+## Current weather
+
+```sh
+curl "http://localhost:5080/weather/current?latitude=35.9&longitude=14.5"
+```
+
+Example HTTP 200 response:
+
+```json
+{"temperatureCelsius":18.5,"source":"Open-Meteo","dataTimeUtc":"2026-12-16T09:00:00Z"}
+```
+
+`dataTimeUtc` is the time the provider's estimate represents, not the time of
+the request or a guarantee of a recent station measurement. Both coordinates
+are required in decimal degrees: latitude from -90 to 90 and longitude from
+-180 to 180, inclusive. Invalid coordinates return HTTP 400 without a lookup.
+For example, omitting `latitude` produces these problem details fields:
+
+```json
+{"status":400,"errors":{"latitude":["Provide a number between -90 and 90 inclusive."]}}
+```
+
+Each valid lookup needs outbound HTTPS access to [Open-Meteo](https://open-meteo.com/).
+Keep the provider attribution when displaying the data and review its
+[usage terms and quotas](https://open-meteo.com/en/terms) before production
+or commercial use. The API waits up to five seconds for the provider. A failed
+lookup or unusable response returns HTTP 502 with these problem details fields,
+never sample or cached weather:
+
+```json
+{"title":"Current weather is unavailable","status":502}
+```
 
 ## Adding a project
 
