@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:2adc1306227ad8fd6752a3178b92cd30637c33bfcdf1e341da321db726571ecb",
+  "pageVersion": "sha256:86f8d85b4a491eda575d91277d1012ee30afd5a224df472afa2051d6265cd5a9",
   "claims": [
     {
       "id": "claim_7d21b67f536743dc9a85e39889d67f82",
-      "statement": "The root Mobby.Counter.slnx solution has no projects and can be listed before restore.",
+      "statement": "The root solution lists the API and its test project; the API can be run locally on port 5080 with the documented command.",
       "evidence": [
         {
           "resource": "repo://Mobby.Counter.slnx",
-          "version": "repo-file-v1:sha256:3c3218784f99806d32d3531be1bdea5b130f5c75458574775e15151459a1027b"
+          "version": "repo-file-v1:sha256:50258cb7d594418c38a9059a191c6030aaa001599b9978da95042ccf2e564305"
         },
         {
-          "resource": "repo://README.md#L7-L20",
-          "version": "repo-lines-v1:sha256:4579eafea0c9e7034e618d713832df6b44c5af2783bbaaea860b0fb22f439f6c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0MTc3ZDdiYTRlZGZkZjUwMGY2YTE5ZWQ4ZjU1NTUzNmM4YmFkODQ4NWM2YTU1ZDI5YTVkZDU5ZjdjOGZiNzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwY2IyMjE3NTdhZjhkY2NmYjdhZTM0ODY2MDdjMDUxYzc4OTEyZGI4MzRiMWY0N2Y1MzM0MmZkN2VjZTM3ZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFmNWRjN2FkNmUwZTRmZmE2ODhkNDVmYzIzYTA1MTY0YWY4OTY4YjczMTRjNDNkYmM0NDk5OTEzZGI2NDdhZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEzMDNkMThiNDdhOTkwZTYzY2NiNWY2M2Q3YmQ3ODE3OGU3NzM1MTBjZGM4ODk0ZTE1YTE1MmI5MjRhYzEzMmQifQ"
+          "resource": "repo://README.md#L7-L16",
+          "version": "repo-lines-v1:sha256:6e747dd191703f3205a6f38d476e78906fd61dde5a46f8bb96a8da32862e6ac2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE1N2JjYTM2MzJjNzkyNTViYzUwZGUzMzZjYTMyNTc3YzllNWJjNzk0MzM5MTQ2NzgyM2RlNzAwZjgzNGIxOGEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE3NDBkNWJjYzAwNGEyZTg0N2E4MTcwOWIyNDgzZjZjODEyMmY1NjA2NTQxZjc2YzI4NGU4NjY5YTcyODhmMjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNmYTQ5ZjVmZDFkNTQ4N2JmZDZlMDJmYTk3OGY4M2ZlNDE0OWYyNjgwZjE4Yjk1MDk4OGZmZDg2MDlhMjQ2ZjYifQ"
         }
       ]
     },
@@ -28,11 +28,11 @@
     },
     {
       "id": "claim_0749a88ab76d43deb103e5e6e14d7387",
-      "statement": "The workspace reserves src for applications and libraries and tests for test projects.",
+      "statement": "The solution keeps the API under src and its tests under tests.",
       "evidence": [
         {
-          "resource": "repo://README.md#L3-L5",
-          "version": "repo-lines-v1:sha256:1fd6055e527cfd657c4b634fe451cdce08526feee7cd38c7586a9e53541a2812:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Q2ODdhZWY4NTU1YzUxYzA5YjFkYTk2NDA2NjgzYjliNGJlYmY0MjMwMDBiNzAxMDAwMWNhNjY5ZGI1NjlmZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTBhZDk5MWZkZGNmZDk0ZDY1MWY2MjNjNjA3ODljMDFkNDA0NTA0OGYwMGI1ZWE2YjgxNDZkMjliZjgyMGM1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2YwNjFjZWUyOTYxY2FlODE5ZmE0MzdkM2JjYzJlODk5NzYzNDk2YTg1YzgyOTRhZWNmOTlkNjYwODFlNzE4ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTc0MGQ1YmNjMDA0YTJlODQ3YTgxNzA5YjI0ODNmNmM4MTIyZjU2MDY1NDFmNzZjMjg0ZTg2NjlhNzI4OGYyNyJ9"
+          "resource": "repo://Mobby.Counter.slnx",
+          "version": "repo-file-v1:sha256:50258cb7d594418c38a9059a191c6030aaa001599b9978da95042ccf2e564305"
         }
       ]
     },
@@ -52,17 +52,73 @@
       "evidence": [
         {
           "resource": "repo://Directory.Packages.props",
-          "version": "repo-file-v1:sha256:71c5495eb0d1a60bbb4ae625f7408ac6ffc91de62115b32b5d2f82148e0f1316"
+          "version": "repo-file-v1:sha256:f930399b1324d827dc540cd2fd9a5431d9f25ba71784b682bbf31d86ea21708e"
         },
         {
-          "resource": "repo://README.md#L36-L48",
-          "version": "repo-lines-v1:sha256:62ebb9a6380f2f28a44d5e36c3ff1b820f5092d0af36f2a45c28bafc1e044624:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5YTE0NjhjNmFiMmVjZjNlOGJlMDU5OGNmMzJiNDIxYzRkMDg3NTYwY2E0YzI5ODgwYzU5YWNjMjMzMzdkYzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2YTkyYTM1N2I2MWUwYjVhYjE5ZGRlZWZjMTJkZDFhZTIzZjM2ZjQxNjk1M2QxOWFkMTU2YTc1MzdmZmQ2ZDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwMzUxMjdkMWJjODA1M2Y3MDI5YjQ0YjQxMWUwN2NkNzA2ZTA4M2EwMDlmNWM4NDk4NGIyMjkwNTA2NGRhOGQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdlYzU2OGVhZGRjYzQ4NDAyNmYxZTMyYWYyMmM3NWYzODUzNjJjZjJjNWMxZGQ5NjhjMDU5MmY1NzE5NTgzMzAifQ"
+          "resource": "repo://tests/Mobby.Counter.Api.Tests/Mobby.Counter.Api.Tests.csproj",
+          "version": "repo-file-v1:sha256:32100e728d2d62af7d17b249b7ba49f63167ce51a81da6506fd6cdbbe5c6f23f"
+        }
+      ]
+    },
+    {
+      "id": "claim_678b0c687e5e454fa798fd6a105ab6c5",
+      "statement": "Valid coordinates trigger one Open-Meteo current-temperature lookup; success returns Celsius, source and the provider's estimate time converted to UTC, without an age cutoff.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Api/OpenMeteoClient.cs#L28-L41",
+          "version": "repo-lines-v1:sha256:780a37434b3f6e35e566e1582a9701cc686257099632cb5ada1ab70b8180e860:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNmYzc5YWRkM2E1ZDJhYWNmNTYyZjRhY2YyYzRjM2NjY2UxZWI4YTA3MGMwYzMxNjQwM2ZkNjQ5ZjcwOGU4NmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5NDM5MzQ5NmNiYjk1NzcxMGJkYWM4N2VmZGIzNzMwODhiNDI0Zjk0NWI1OTIxZjAwMzY3M2RlNWI4ZTA4YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiMzM0N2RlNGFhOWI4MDlhOTJiODYyZjBjZGQ2ODI0MjkzOWFiNTU1NmQwYzc0MDBjOGI0YTEyMDk3MDZmYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlYWY3YWU4ODg0MTIwYmVhMzdlNjk0NDM3MmU3NTVjMWQ2NTQzYTBkN2VkY2NhNWU3MzQ2NDFkZTc1YTFmZmYifQ"
+        },
+        {
+          "resource": "repo://tests/Mobby.Counter.Api.Tests/CurrentWeatherTests.cs#L18-L43",
+          "version": "repo-lines-v1:sha256:0df9459c8f6d9076766aaeb87e6f6804e9bcfe0b3f6653f3fb20c072e86379d7:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MzAzYjU4YTRhN2JjOTQ4NTUxN2NmNTJhM2ExOWYzZWU4YTY2MjQ4YWZlYjgwMGRlMmQ1NmI1ZDExYmQzZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkYmE1ZTMxZjU1NTgyMjJmODZhOGMzNTg1YTM3NzAwMzUyNDk0NzBmZWUxOTg4MTRhNWFjMTRmOWE3NjBhZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiMzFlM2Y3ZDg5YTAyOWI0NWU5YmUwZWVkOGQ2NTQwODU4YjYwNTc2ODc2NTU0M2NiYWIyMzU3YWRkZjc0NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3YTJkOWVkODEzMzI3NzFlZTE3NGQ5MDljODE2ZGI4ZjU0ZTY1YjMyMjkyMDQxYWJiZTE4ZjI4M2Q4YTAwYmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8edb953cc04247708ac27451c180ca1f",
+      "statement": "Missing, non-finite or out-of-range coordinates return HTTP 400 before the upstream lookup; latitude and longitude limits are inclusive.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Api/Program.cs#L13-L34",
+          "version": "repo-lines-v1:sha256:2dbbb09b8ac3969897292a7b746fb69c4c9348540dfea4f752ec4ef6e7556f90:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxZDE3Y2RmNThkNWUzNmM1NjUyYjVkYjU1NzAwYmU3NDhiMGQyZGE0OWIwOTZlNDE0NmVlZjFjNjEwODhhMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhZjExOTRmNzBlM2IxMDFmZjQ0N2FkNjI3NzI4MTMwNWRhZGQzNTRjZjhjM2ViNWY4MmY0NGMzMTdhNDUwZGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ3Y2Y4YzhkNWRjYzI4ODA0NGE0YWU1NjVjYzBmYzdhYzJkZWZjYjZlOGE2YWYwZDdjM2M4OGQ4YzgxOGEzZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3MTA5NTVjYWVhODllNTE4YzYyZDE2ODI3NjI1YTE3NmNhZmMzY2Y5MzE4ZjU3N2NlZTg5OTgzNjhjZGEyMjQifQ"
+        },
+        {
+          "resource": "repo://tests/Mobby.Counter.Api.Tests/CurrentWeatherTests.cs#L18-L69",
+          "version": "repo-lines-v1:sha256:a315bd097c72c0e646f74ac3c30ff8c579bfd4db001d40363bd57a0a75dc6aa3:eyJzZWxlY3RlZExpbmVDb3VudCI6NTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4MzAzYjU4YTRhN2JjOTQ4NTUxN2NmNTJhM2ExOWYzZWU4YTY2MjQ4YWZlYjgwMGRlMmQ1NmI1ZDExYmQzZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJiMzFlM2Y3ZDg5YTAyOWI0NWU5YmUwZWVkOGQ2NTQwODU4YjYwNTc2ODc2NTU0M2NiYWIyMzU3YWRkZjc0NmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2ZTRmMzFlMmZhMjlkMjA5NTA3MTg3MWViNzdlZTdjYzkyMzMzYWM0NWQyM2Y2MzQ4ZmFhMTgxNjk4ZmM0YjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2cafe7590ce349a0934d45f13b398a8d",
+      "statement": "The provider client has a five-second timeout; failed lookups and unusable data return HTTP 502 without substitute weather.",
+      "evidence": [
+        {
+          "resource": "repo://src/Mobby.Counter.Api/OpenMeteoClient.cs#L10-L41",
+          "version": "repo-lines-v1:sha256:c0ae5a01ecf0d736a4413acf6772614946f36680951885f12568f71f9ab2a4fa:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMTYzMzQzNDEyNmE3ZGNlYWQ3ZjAxYTA1MDhlMmQ0OTRjZmNkMzJjNDYyMzI5MzQwNGM3NGYxYWI5MTUxZTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE5NDM5MzQ5NmNiYjk1NzcxMGJkYWM4N2VmZGIzNzMwODhiNDI0Zjk0NWI1OTIxZjAwMzY3M2RlNWI4ZTA4YWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5NWFmZmFiOTUzZjc5MjliY2RlZTE3ZTYyMGIzZWFkOWM0OWVjZTQ3N2VkMTNlYzE0ODdjZmYwOTI0OTMzNmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlYWY3YWU4ODg0MTIwYmVhMzdlNjk0NDM3MmU3NTVjMWQ2NTQzYTBkN2VkY2NhNWU3MzQ2NDFkZTc1YTFmZmYifQ"
+        },
+        {
+          "resource": "repo://src/Mobby.Counter.Api/Program.cs#L34-L38",
+          "version": "repo-lines-v1:sha256:b3d7b861a44a69cc3dd1aef412849667a1bd90592e5b2085d195b8cbc5a5e0fb:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFmMTE5NGY3MGUzYjEwMWZmNDQ3YWQ2Mjc3MjgxMzA1ZGFkZDM1NGNmOGMzZWI1ZjgyZjQ0YzMxN2E0NTBkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNkZGVmNzI0Nzg2YjRhZjQ1YWI3Y2FkODFkMzc3YWU1NDNiYjc4NDEyOTY1NjhmYjUyMjY5OThhZWMyMTYzNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTQ0YWQ3MGJkOWVhOGVjMDc4Y2Y4MmEzZTg5MmE1YWFhMjY5ZGJmMWNmYzExMDU4YWNmM2JlNzQ2ZmNiMDhmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTdhZWYxMjM5ZmFkYWM0MTg5MmE4NDkyOTM2NzRkZDQwNTI3M2RiZWE4YjBiMmU1ZTY0NDU3ZDAxNTU3YjY2MCJ9"
+        },
+        {
+          "resource": "repo://src/Mobby.Counter.Api/Program.cs#L6-L10",
+          "version": "repo-lines-v1:sha256:cad8e7c97c2e03a61783eb2f8f52d8bef3b9c98c3c4ee4ef816a30e3ae623734:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzFlNTBhZTZkYmY5ODQyYWM5Y2JmYzdkMTNjMWE2NWZlZGFlOTYwZTViNzA2MTk3MTM0MzRmYzExN2MxNTg5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNkZGVmNzI0Nzg2YjRhZjQ1YWI3Y2FkODFkMzc3YWU1NDNiYjc4NDEyOTY1NjhmYjUyMjY5OThhZWMyMTYzNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTA2MTk0ZjFmMzJlMWFmNTFjNzk4NzQ0ZTYyZWMxN2VhNzkwYjk1YjA5YTViZmI2ZjRiMmZhODlmNTgxZDUxYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAwMWYwZjliOTc4NDRiY2VhNThhMDIyNzM2OTFkYWJlZTIyZmI0M2Y5MDMxZGMzNjBkYmQ5YmEyNTkxOTg4ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ef9bd6a834a94266ad12901d0eb639d4",
+      "statement": "The endpoint tests replace the outbound HTTP handler rather than contacting Open-Meteo.",
+      "evidence": [
+        {
+          "resource": "repo://tests/Mobby.Counter.Api.Tests/CurrentWeatherTests.cs#L152-L173",
+          "version": "repo-lines-v1:sha256:3dbeea308a9a43831001bbe4bb09cf44f0c8aad21e59954e64f30d770228268a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0MTlhNmRjYzA0ZTIxM2EzYzdhNzdhNDU2YjAxZTc2ZDFlZjc4Y2QwMGJiZWMxZDhmODE0NThmZTkzZWRjNTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0ZmMzNDk2MWRmN2QyZDFmYmYwOWVlZDFhMTgyZDA4Yjg4N2NkYzE3MjUzYmQyNDU0MjkxYmM5MGIzNmEwMGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUyMmZhYTUzNWJkMmVhM2Q1MmU3NDFlZDQ1NDQzNWI3ZmU0OWU4MzU4NmU5NDNkOThkODJiYmZiMjRkMWY1YzUifQ"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-14T13:39:14.348Z"
+    "at": "2026-12-16T10:38:55.047Z"
   }
 }

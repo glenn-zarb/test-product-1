@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:2adc1306227ad8fd6752a3178b92cd30637c33bfcdf1e341da321db726571ecb",
+      "pageVersion": "sha256:86f8d85b4a491eda575d91277d1012ee30afd5a224df472afa2051d6265cd5a9",
       "completedBy": "copilot",
-      "completedRunId": "689c92de-4370-4827-be2f-25f162d0b9ef",
-      "gitHead": "4b2d9fca5c77ecd9a6434506dcf92d6a68b924c3",
-      "sourceFingerprint": "sha256:a6ae7dc887376a3c0c29ddbde6bc744f46e892f96294287df25ead10202acc8a"
+      "completedRunId": "20382b36-66cd-4547-807c-5ef9d244544b",
+      "gitHead": "8a853652abd671d3514f6cbe220df5402d4b3349",
+      "sourceFingerprint": "sha256:f02ee7525f19f3bf881570babb9d4a6640399c27ad9c5c430da0e117edb0f9e0"
     }
   }
 }
