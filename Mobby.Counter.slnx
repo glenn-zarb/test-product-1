@@ -1,2 +1,6 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mobby.Counter.Api/Mobby.Counter.Api.csproj" />
+  </Folder>
+  <Project Path="tests/Mobby.Counter.Api.Tests/Mobby.Counter.Api.Tests.csproj" />
 </Solution>
